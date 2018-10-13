@@ -47,4 +47,5 @@ If the firewall return status inactive type
 Sources:
 
 [Wikipedia](https://en.wikipedia.org/wiki/Nginx)
+
 [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-16-04)
