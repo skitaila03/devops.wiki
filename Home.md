@@ -1,5 +1,5 @@
 - [Aws](#aws)
-  * [Aws-Info](#AWS-Info)
+  * [Aws-Info](https://github.com/skitaila03/devops/wiki/AWS-Info)
     + [Sub-sub-heading](#sub-sub-heading)
 - [Heading](#heading-1)
   * [Sub-heading](#sub-heading-1)
