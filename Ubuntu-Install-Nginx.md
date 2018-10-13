@@ -47,4 +47,5 @@ If the firewall return status inactive type
 Sources:
 
 [Wikipedia](https://en.wikipedia.org/wiki/Nginx)
-[DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-16-04)
+[ItzGeek](https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-mariadb-on-ubuntu-16-04.html)
+[Vultr](https://www.vultr.com/docs/how-to-install-apache-24-mariadb-10-and-php-7x-on-ubuntu-16-04)
