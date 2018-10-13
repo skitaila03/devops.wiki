@@ -12,7 +12,8 @@
 - [Ubuntu](https://github.com/skitaila03/devops/wiki/Ubuntu)
   * [APT](https://github.com/skitaila03/devops/wiki/Ubuntu-APT)
   * [Ubuntu-Set-Hostname](https://github.com/skitaila03/devops/wiki/Ubuntu-Set-Hostname)
-
+  * [Ubuntu-Install-Nginx](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-Nginx)
+  * [Ubuntu-Install-MariaDB](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-MariaDB)
 ***
 Sources:
 
