@@ -3,3 +3,5 @@
 
 - [PuTTY](https://github.com/skitaila03/devops/wiki/PuTTY)
   * [PuTTY-SSH-Connect](https://github.com/skitaila03/devops/wiki/PuTTY-SSH-Connect)
+
+- [Ubuntu](https://github.com/skitaila03/devops/wiki/Ubuntu)
