@@ -2,9 +2,5 @@
   * [Aws-Info](https://github.com/skitaila03/devops/wiki/AWS-Info)
   * [AWS-Deploy-EC2-Instance](https://github.com/skitaila03/devops/wiki/AWS-Deploy-EC2-Instance)
 
-- [Heading](#heading-1)
-  * [Sub-heading](#sub-heading-1)
-    + [Sub-sub-heading](#sub-sub-heading-1)
-- [Heading](#heading-2)
-  * [Sub-heading](#sub-heading-2)
-    + [Sub-sub-heading](#sub-sub-heading-2)
+- [PuTTY](https://github.com/skitaila03/devops/wiki/PuTTY)
+  * [PuTTY-SSH-Connect](https://github.com/skitaila03/devops/wiki/PuTTY-SSH-Connect)
