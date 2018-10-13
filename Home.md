@@ -10,6 +10,7 @@
 
 - [Ubuntu](https://github.com/skitaila03/devops/wiki/Ubuntu)
   * [APT](https://github.com/skitaila03/devops/wiki/Ubuntu-APT)
+  * [Ubuntu-Set-Hostname](https://github.com/skitaila03/devops/wiki/Ubuntu-Set-Hostname)
 
 ***
 Sources:
