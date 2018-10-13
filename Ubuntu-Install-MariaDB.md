@@ -34,12 +34,14 @@ mysql  Ver 15.1 Distrib 10.0.36-MariaDB, for debian-linux-gnu (x86_64) using rea
 
 `sudo mysql -u root -p`
 
-https://i.imgur.com/SgfCCq3.png
+![img1](https://i.imgur.com/SgfCCq3.png)
 
 7. Done
 ***
 Sources:
 
 [Wikipedia](https://en.wikipedia.org/wiki/MariaDB)
+
 [ItzGeek](https://www.itzgeek.com/how-tos/linux/ubuntu-how-tos/install-mariadb-on-ubuntu-16-04.html)
+
 [Vultr](https://www.vultr.com/docs/how-to-install-apache-24-mariadb-10-and-php-7x-on-ubuntu-16-04)
