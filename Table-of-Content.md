@@ -5,3 +5,4 @@
   * [PuTTY-SSH-Connect](https://github.com/skitaila03/devops/wiki/PuTTY-SSH-Connect)
 
 - [Ubuntu](https://github.com/skitaila03/devops/wiki/Ubuntu)
+  * [APT](https://github.com/skitaila03/devops/wiki/Ubuntu-APT)
