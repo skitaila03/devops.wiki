@@ -17,6 +17,7 @@ Secure Shell (SSH) is a cryptographic network protocol for operating network ser
 ![img2](https://i.imgur.com/T6UEbds.png)
 
 # Putty - Login with Key #
+### Steps
 1. Open PuTTY
 2. Insert IP/Hostname
 3. Insert the port ( Default it is 22 for SSH)
@@ -42,4 +43,5 @@ Secure Shell (SSH) is a cryptographic network protocol for operating network ser
 
 ***
 Sources:
+
 [Wikipedia](https://en.wikipedia.org/wiki/Secure_Shell)
