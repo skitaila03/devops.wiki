@@ -7,7 +7,7 @@
 
 - [PuTTY](https://github.com/skitaila03/devops/wiki/PuTTY)
   * [PuTTY-SSH-Connect](https://github.com/skitaila03/devops/wiki/PuTTY-SSH-Connect)
-  * [PuTTY-SSH-Connect](PuTTY-Adding-Windows-Hosts)
+  * [PuTTY-Adding-Windows-Hosts](https://github.com/skitaila03/devops/wiki/PuTTY-Adding-Windows-Hosts)
 
 - [Ubuntu](https://github.com/skitaila03/devops/wiki/Ubuntu)
   * [APT](https://github.com/skitaila03/devops/wiki/Ubuntu-APT)
