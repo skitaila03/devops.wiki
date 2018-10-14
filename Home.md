@@ -2,7 +2,7 @@
 **DevOps** (a clipped compound of "development" and "operations") is a software development methodology that combines software development (Dev) with information technology operations (Ops). The goal of DevOps is to shorten the systems development life cycle while also delivering features, fixes, and updates frequently in close alignment with business objectives. The DevOps approach is to include automation and event monitoring at all steps of the software build.
 
 # Table of Content
-- [Aws](https://github.com/skitaila03/devops/wiki/AWS-Info)
+- [Aws](https://github.com/skitaila03/devops/wiki/AWS)
   * [AWS-Deploy-EC2-Instance](https://github.com/skitaila03/devops/wiki/AWS-Deploy-EC2-Instance)
 
 - [PuTTY](https://github.com/skitaila03/devops/wiki/PuTTY)
