@@ -87,6 +87,7 @@ Save
 
 `sudo systemctl restart php7.2-fpm`
 
+![img1](https://i.imgur.com/MhV9IpD.png)
 ***
 Sources:
 
