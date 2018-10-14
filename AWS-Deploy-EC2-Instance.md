@@ -1,3 +1,4 @@
+*How to deploy aws ec2 instances*
 # AWS - Deploy EC2 Instance #
 In this tutorial we will learn how to deploy a new instance on AWS EC2.
 ### Steps
