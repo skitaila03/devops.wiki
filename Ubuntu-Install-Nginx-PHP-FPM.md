@@ -94,3 +94,5 @@ Sources:
 [PHP](http://php.net/manual/ro/install.fpm.php)
 
 [DigitalOcean](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04)
+
+[AlbertoGrespan](https://albertogrespan.com/blog/running-multiple-domains-or-subdomains-in-nginx-with-server-blocks/)
