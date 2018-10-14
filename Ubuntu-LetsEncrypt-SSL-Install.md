@@ -21,7 +21,7 @@
 
 `sudo apt-get install python-certbot-nginx`
 
-6. Generate ssl certificate ( you'l have to run it twice to generate it for domain and www.domain )
+6. Generate ssl certificate for nginx ( you'l have to run it twice to generate it for domain and www.domain )
 
 `sudo certbot --nginx certonly`
 
