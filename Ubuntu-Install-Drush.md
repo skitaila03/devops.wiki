@@ -1,6 +1,6 @@
 *How to install drush on ubuntu*
 # Info #
-**Drush ** (DRUpal SHell[1][2]) is a computer software shell-based application used to control, manipulate, and administer Drupal websites. On the surface, drush is a tool for updating site modules, however Drush has a more comprehensive list of features.
+**Drush** (DRUpal SHell[1][2]) is a computer software shell-based application used to control, manipulate, and administer Drupal websites. On the surface, drush is a tool for updating site modules, however Drush has a more comprehensive list of features.
 
 ### Steps
 1. Open terminal
