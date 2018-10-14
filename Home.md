@@ -16,6 +16,8 @@
     + [Ubuntu-Install-Nginx-PHP-FPM](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-Nginx-PHP-FPM)
     + [Ubuntu-LetsEncrypt-SSL-Install](https://github.com/skitaila03/devops/wiki/Ubuntu-LetsEncrypt-SSL-Install)
   * [Ubuntu-Install-MariaDB](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-MariaDB)
+    + [Ubuntu-MariaDB-Create-Drupal-Database-&-User](https://github.com/skitaila03/devops/wiki/Ubuntu-MariaDB-Create-Drupal-Database-&-User)
+    + [Ubuntu-MariaDB-Create-CiviCRM-Database-&-User](https://github.com/skitaila03/devops/wiki/Ubuntu-MariaDB-Create-CiviCRM-Database-&-User)
   * [Ubuntu-Install-PHP-7.2](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-PHP-7.2)
   * [Ubuntu-AutoUpdate-via-Cron](https://github.com/skitaila03/devops/wiki/Ubuntu-AutoUpdate-via-Cron)
   * [Ubuntu-Install-Drush](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-Drush)
