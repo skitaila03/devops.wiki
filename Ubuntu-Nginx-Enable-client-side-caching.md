@@ -14,12 +14,17 @@ Some files don’t ever change, or change rarely, so there’s no need to have u
        #...
        #Other configuration
 
-       location ~* \.(jpg|jpeg|png|gif|ico)$ {
-           expires 30d;
-        }
-        location ~* \.(css|js)$ {
-           expires 7d;
-        }
+       location ~* \.(?:jpg|jpeg|gif|png|ico|cur|gz|svg|mp4|ogg|ogv|webm|htc)$ {
+		access_log off;
+		add_header Cache-Control "max-age=2592000";		
+		expires 30d;
+	}
+
+       location ~* \.(css|js)$ {
+		add_header Cache-Control "max-age=31536000";
+		access_log off;
+		expires 7d;
+	}
 
        #...
        #Other configuration#
