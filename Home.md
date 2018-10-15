@@ -21,6 +21,7 @@
     + [Ubuntu-Nginx-Block-Access-to-Hidden-Files](https://github.com/skitaila03/devops/wiki/Ubuntu-Nginx-Block-Access-to-Hidden-Files)
     + [Ubuntu-Nginx-Allow-Well-Known-URLS](https://github.com/skitaila03/devops/wiki/Ubuntu-Nginx-Allow-Well-Known-URLS)
     + [Ubuntu-Nginx-Allow-Robots.txt](https://github.com/skitaila03/devops/wiki/Ubuntu-Nginx-Allow-Robots.txt)
+    + [Ubuntu-Nginx-Disable-Txt-and-Log](https://github.com/skitaila03/devops/wiki/Ubuntu-Nginx-Disable-Txt-and-Log)
   * [Ubuntu-Install-MariaDB](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-MariaDB)
     + [Ubuntu-MariaDB-Create-Drupal-Database-&-User](https://github.com/skitaila03/devops/wiki/Ubuntu-MariaDB-Create-Drupal-Database-&-User)
     + [Ubuntu-MariaDB-Create-CiviCRM-Database-&-User](https://github.com/skitaila03/devops/wiki/Ubuntu-MariaDB-Create-CiviCRM-Database-&-User)
