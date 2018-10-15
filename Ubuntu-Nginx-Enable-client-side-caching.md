@@ -39,3 +39,4 @@ Some files don’t ever change, or change rarely, so there’s no need to have u
 Sources:
 
 [Medium](https://medium.com/@jgefroh/a-guide-to-using-nginx-for-static-websites-d96a9d034940)
+[Medium](https://medium.com/@jasonrigden/how-to-host-a-static-website-with-nginx-8b2dd0c5b301)
