@@ -14,17 +14,13 @@ Some files don’t ever change, or change rarely, so there’s no need to have u
        #...
        #Other configuration
 
-       location ~* \.(?:jpg|jpeg|gif|png|ico|cur|gz|svg|mp4|ogg|ogv|webm|htc)$ {
-                add_header Cache-Control "public";
-		access_log off;	
-		expires 30d;
-	}
-
-       location ~* \.(css|js)$ {
-		add_header Cache-Control "public";
+       location ~* \.(?:css|js|jpg|jpeg|gif|png|ico|cur|gz|svg|mp4|ogg|ogv|webm|htc)$ {
+		try_files $uri @rewrite;
 		access_log off;
-		expires 7d;
-	}
+		log_not_found off;	
+		expires max;
+		add_header Cache-Control "public";
+       }
 
        #...
        #Other configuration#
