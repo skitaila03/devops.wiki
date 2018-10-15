@@ -1,4 +1,4 @@
-*How to enable well-know urls*
+*How to enable robots.txt in nginx server block?*
 # Steps #
 
 1. Open terminal
