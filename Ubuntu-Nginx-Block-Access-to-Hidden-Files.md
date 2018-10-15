@@ -14,9 +14,9 @@ Block access to "hidden" files and directories whose names begin with a period. 
        #...
        #Other configuration
 
-    location ~ (^|/)\. {
-        return 403;
-    }
+       location ~ (^|/)\. {
+              return 403;
+       }
 
        #...
        #Other configuration#
