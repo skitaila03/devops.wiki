@@ -33,11 +33,35 @@ Save
 
 `mkdir -p /home/ubuntu/html/domain/public_html` 
 
-8. Create html logs directory
+8. Set permissions 755 default for html domain directory
+
+`setfacl -d -m -R u::rwx /home/ubuntu/html/domain/public_html`
+
+`setfacl -d -m -R g::rx /home/ubuntu/html/domain/public_html`
+
+`setfacl -d -m -R o::rx /home/ubuntu/html/domain/public_html`
+
+9. Create html logs directory
 
 `mkdir -p /home/ubuntu/html/domain/logs`
 
-7. Configure Nginx to Use the PHP Processor
+10. Create logs files
+
+`touch /home/ubuntu/html/domain/logs/access.log`
+
+`touch /home/ubuntu/html/domain/logs/error.log`
+
+11. Change permissions on log files
+
+`sudo chown :www-data /home/ubuntu/html/domain/logs/access.log`
+
+`sudo chmod 775 /home/ubuntu/html/domain/logs/access.log`
+
+`sudo chown :www-data /home/ubuntu/html/domain/logs/error.log`
+
+`sudo chmod 775 /home/ubuntu/html/domain/logs/error.log`
+
+12. Configure Nginx to Use the PHP Processor
 
 * Enter in nginx config path
 
@@ -55,9 +79,9 @@ Save
 
         server {
 
-	        listen 80 default_server;
+	        listen 80;
 
-	        listen [::]:80 default_server;
+	        listen [::]:80;
 
 	        root /home/ubuntu/html/domain/public_html;
 
@@ -79,11 +103,11 @@ Save
         }
 
 
-7. Link sites-available to sites-enabled
+13. Link sites-available to sites-enabled
 
 `sudo ln -s /etc/nginx/sites-available/example.com /etc/nginx/sites-enabled/example.com`
 
-8. Restart php-fpm
+14. Restart php-fpm
 
 `sudo systemctl restart php7.2-fpm`
 
