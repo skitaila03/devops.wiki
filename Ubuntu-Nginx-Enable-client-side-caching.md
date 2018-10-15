@@ -7,6 +7,7 @@ Some files don’t ever change, or change rarely, so there’s no need to have u
 2. Edit Nginx Domain Server Block
 
 `sudo nano /etc/nginx/sites-available/domain`
+
 3. Add the following
 >
     server {
