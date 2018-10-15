@@ -97,7 +97,15 @@ Save
 	        }
 
 	        location ~ \.php$ {
+		        fastcgi_split_path_info ^(.+?\.php)(|/.*)$;
 		        include snippets/fastcgi-php.conf;
+		        include fastcgi_params;
+		        fastcgi_param HTTP_PROXY "";
+        	        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        	        fastcgi_param PATH_INFO $fastcgi_path_info;
+        	        fastcgi_param QUERY_STRING $query_string;
+        	        fastcgi_intercept_errors on;
+
 		        fastcgi_pass unix:/run/php/php7.2-fpm.sock;
 	        }
         }
