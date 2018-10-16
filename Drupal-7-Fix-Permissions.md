@@ -35,6 +35,7 @@ How to fix permissions on web root folder in drupal 7
 `sudo chown www-data -R files`
 
 8. Locate .htaccess
+
 `cd /home/ubuntu/html/domain/public_html/drupal/`
 
 `locate .htaccess`
