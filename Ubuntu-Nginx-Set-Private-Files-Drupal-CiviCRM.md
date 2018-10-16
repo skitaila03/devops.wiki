@@ -28,9 +28,4 @@
 ***
 Sources:
 
-[Medium](https://medium.com/@jgefroh/a-guide-to-using-nginx-for-static-websites-d96a9d034940)
-[Medium](https://medium.com/@jasonrigden/how-to-host-a-static-website-with-nginx-8b2dd0c5b301)
-
-
-
 [CiviCRM Forum](https://forum.civicrm.org/index.php%3Ftopic=33760.0.html)
