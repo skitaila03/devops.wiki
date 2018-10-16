@@ -12,21 +12,21 @@
        #...
        #Other configuration
 
-	location ~ ^/sites/[^/]+/files/.*\.php$ {
+       location ~ ^/sites/[^/]+/files/.*\.php$ {
         	deny all;
-	}
+       }
 
-        location ~ ^/sites/.*/files/styles/ { # For Drupal >= 7
+       location ~ ^/sites/.*/files/styles/ { # For Drupal >= 7
         	try_files $uri @rewrite;
-    	}
+       }
 
-    	location ~ ^(/[a-z\-]+)?/system/files/ { 
+       location ~ ^(/[a-z\-]+)?/system/files/ { 
         	try_files $uri /index.php?$query_string;
-    	}
+       }
 
-    	location ~ ^/sites/.*/private/ {
+       location ~ ^/sites/.*/private/ {
               	return 403;
-       	}
+       }
 
        #...
        #Other configuration#
