@@ -39,4 +39,4 @@ How to fix permissions on web root folder in drupal 7
 ***
 Sources
 
-[https://www.drupal.org/node/244924](Drupal)
+[Drupal](https://www.drupal.org/node/244924](Drupal)
