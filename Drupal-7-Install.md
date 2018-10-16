@@ -38,24 +38,6 @@
 
 7. Finish Installation
 
-* Fix permissions after you finished installing all the modules.
-
-`cd /home/ubuntu/domain/public_html/`
-
-`sudo chown -R ubuntu:www-data *`
-
-`sudo find . -type d -exec chmod 755 {} \;`
-
-`sudo find . -type f -exec chmod 640 {} \;`
-
-* Fix files permissions
-
-`cd /home/ubuntu/html/domain/public_html/drupal/sites/default`
-
-`sudo find files -type f -exec chmod 664 {} \;`
-
-`sudo chown www-data -R files`
-
 ![img6](https://i.imgur.com/oh537hv.png)
 
 ***
