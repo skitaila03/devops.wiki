@@ -38,9 +38,17 @@
 
 7. Finish Installation
 
-* After you finished the installation set permissions 755 on drupal
+* After you finished the installation fix permissions
 
-`sudo chmod -R 755 /home/ubuntu/domain/public_html/drupal`
+`cd /home/ubuntu/domain/public_html/`
+
+`sudo chown -R ubuntu:www-data *`
+
+`sudo find . -type d -exec chmod 755 {} \;`
+
+`sudo find . -type f -exec chmod 640 {} \;`
+
+`sudo find sites/default/files/config* -type f -exec chmod 664 {} \;`
 
 ![img6](https://i.imgur.com/oh537hv.png)
 
