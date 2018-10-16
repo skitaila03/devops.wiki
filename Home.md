@@ -31,6 +31,7 @@
     + [Ubuntu-Drush-Download-Drupal-7](https://github.com/skitaila03/devops/wiki/Ubuntu-Drush-Download-Drupal-7)
 
 - [Drupal-7-Install](https://github.com/skitaila03/devops/wiki/Drupal-7-Install)
+  * [Drupal-7-Install-CiviCRM](https://github.com/skitaila03/devops/wiki/Drupal-7-Install-CiviCRM)
 
 ***
 Sources:
