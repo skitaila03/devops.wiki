@@ -23,6 +23,7 @@ How to fix permissions on web root folder in drupal 7
 
 5. Go to the sites/default
 
+
 `cd /home/ubuntu/html/domain/public_html/drupal/sites/default`
 
 6. Give files permissions 664
