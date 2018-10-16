@@ -40,7 +40,7 @@
 
 	        ssl_protocols TLSv1.2;
 
-                ssl_ciphers AES256+EECDH:AES256+EDH:!aNULL;
+	        ssl_ciphers AES256+EECDH:AES256+EDH:!aNULL;
 	        ssl_prefer_server_ciphers on;
 
 	        ssl_session_timeout 10m;
@@ -50,18 +50,18 @@
 	        ssl_certificate /etc/letsencrypt/live/domain/fullchain.pem;
         	ssl_certificate_key /etc/letsencrypt/live/domain/privkey.pem;
 
-                ssl_ecdh_curve secp384r1;
+	        ssl_ecdh_curve secp384r1;
 
-                ssl_stapling on; 
-                ssl_stapling_verify on;
+	        ssl_stapling on; 
+	        ssl_stapling_verify on;
 
-                ssl_dhparam ssl/dhparam.pem;
+	        ssl_dhparam ssl/dhparam.pem;
                 
-                add_header Strict-Transport-Security "max-age=31536000; includeSubdomains";
-                add_header X-Frame-Options DENY;
-                add_header X-Content-Type-Options nosniff;
+	        add_header Strict-Transport-Security "max-age=31536000; includeSubdomains";
+	        add_header X-Frame-Options DENY;
+	        add_header X-Content-Type-Options nosniff;
 
-                gzip off;
+	        gzip off;
             #...
             #Other configuration
             #...
