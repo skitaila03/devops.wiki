@@ -14,7 +14,7 @@ This suite is primarily a set of APIs and tools to improve the developer experie
 
 4. Download [Ctools](https://www.drupal.org/project/ctools) for drupal 7
 
-5. Install civicrm from link 
+5. Install ctools from link 
 
 ![img4](https://i.imgur.com/QvpgGZ5.png)
 
