@@ -1,4 +1,4 @@
-* How to enable job in civicrm*
+*How to enable job in civicrm?*
 # Steps #
 1. Open terminal
 2. Type
