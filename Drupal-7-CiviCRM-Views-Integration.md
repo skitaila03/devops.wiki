@@ -9,6 +9,8 @@
 
 4. Save file
 5. You should now be able to create Drupal Views based on CiviCRM data
+
+![img2](https://i.imgur.com/pOQih9k.png)
 ***
 Sources
 
