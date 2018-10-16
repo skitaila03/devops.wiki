@@ -36,6 +36,7 @@
 - [Drupal-7-Install](https://github.com/skitaila03/devops/wiki/Drupal-7-Install)
   * [Drupal-7-Install-CiviCRM](https://github.com/skitaila03/devops/wiki/Drupal-7-Install-CiviCRM)
     + [Drupal-7-CiviCRM-Views-Integration](https://github.com/skitaila03/devops/wiki/Drupal-7-CiviCRM-Views-Integration)
+    + [Drupal-7-Configuring-CiviCRM](https://github.com/skitaila03/devops/wiki/Drupal-7-Configuring-CiviCRM)
   * [Drupal-7-Install-Ctools](https://github.com/skitaila03/devops/wiki/Drupal-7-Install-Ctools)
   * [Drupal-7-Install-Views](https://github.com/skitaila03/devops/wiki/Drupal-7-Install-Views)
   * [Drupal-7-Fix-Permissions](https://github.com/skitaila03/devops/wiki/Drupal-7-Fix-Permissions)
