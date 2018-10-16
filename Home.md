@@ -29,6 +29,9 @@
   * [Ubuntu-AutoUpdate-via-Cron](https://github.com/skitaila03/devops/wiki/Ubuntu-AutoUpdate-via-Cron)
   * [Ubuntu-Install-Drush](https://github.com/skitaila03/devops/wiki/Ubuntu-Install-Drush)
     + [Ubuntu-Drush-Download-Drupal-7](https://github.com/skitaila03/devops/wiki/Ubuntu-Drush-Download-Drupal-7)
+
+- [Drupal-7-Install](https://github.com/skitaila03/devops/wiki/Drupal-7-Install)
+
 ***
 Sources:
 
