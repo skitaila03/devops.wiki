@@ -44,9 +44,6 @@
 
 ![img2](https://i.imgur.com/h4JNwrt.png)
 
-10. Give permision 755 back default folder
-
-`chmod -R 755 /home/ubuntu/html/devops-compucorp.ml/public_html/drupal/sites/default`
 * Done
 
 ***
