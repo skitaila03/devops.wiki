@@ -38,7 +38,7 @@
 
 7. Finish Installation
 
-* After you finished the installation fix permissions
+* Fix permissions after you finished installing all the modules.
 
 `cd /home/ubuntu/domain/public_html/`
 
