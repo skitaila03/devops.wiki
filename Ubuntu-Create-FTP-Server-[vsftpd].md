@@ -25,6 +25,52 @@
 
 `sudo ufw allow 40000:50000/tcp`
 
+6. Edit /etc/vsftpd.conf
+
+* Add the following on bottom
+
+> 
+    pasv_enable=YES
+    pasv_addr_resolve=YES
+    pasv_min_port=40000
+    pasv_max_port=50000
+
+    user_sub_token=ubuntu
+    local_root=/home/ubuntu/html/domain
+
+    userlist_enable=YES
+    userlist_file=/etc/vsftpd.userlist
+    userlist_deny=NO
+
+    file_open_mode=644
+
+* Uncomment the following
+
+>
+
+    write_enable=YES
+    local_umask=022
+    anon_upload_enable=YES
+    anon_mkdir_write_enable=YES
+    use_localtime=YES
+    xferlog_enable=YES
+    connect_from_port_20=YES
+    ascii_upload_enable=YES
+    ascii_download_enable=YES
+    ftpd_banner=Welcome to Domain FTP HTML.
+    chroot_local_user=YES
+    allow_writeable_chroot=YES
+    ls_recurse_enable=YES
+    utf8_filesystem=YES
+
+6. Add ubuntu to the userlist
+
+`echo "ubuntu" | sudo tee -a /etc/vsftpd.userlist`
+
+6. Restart vsftpd
+
+`sudo systemctl restart vsftpd`
+
 ***
 Sources:
 
