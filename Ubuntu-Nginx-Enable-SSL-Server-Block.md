@@ -8,9 +8,9 @@
 
 `sudo nano domain`
 
-3. Generate a 4096b key
+3. Generate a 2048b key
 
-`openssl dhparam -out /etc/nginx/ssl/dhparam.pem 4096`
+`sudo openssl dhparam -out /etc/nginx/ssl/dhparam.pem 2048`
 
 4. Enable http to https redirect
 
