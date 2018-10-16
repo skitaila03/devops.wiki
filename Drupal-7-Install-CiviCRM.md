@@ -30,6 +30,23 @@
 
 ![img5](https://i.imgur.com/L7RvqtA.png)
 
+7. Go to the civicrm website 
+
+`http://domain/drupal/sites/all/modules/civicrm/install/index.php#requirements`
+
+8. Give permision 777 to default folder
+
+`chmod -R 777 /home/ubuntu/html/devops-compucorp.ml/public_html/drupal/sites/default`
+
+9. Insert civicrm database and install civicrm
+
+![img1](https://i.imgur.com/pLx4CdF.png)
+
+![img2](https://i.imgur.com/h4JNwrt.png)
+
+10. Give permision 755 back default folder
+
+`chmod -R 755 /home/ubuntu/html/devops-compucorp.ml/public_html/drupal/sites/default`
 * Done
 
 ***
