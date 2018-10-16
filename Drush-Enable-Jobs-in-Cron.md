@@ -4,12 +4,13 @@
 2. Type
 
 >
-   sudo drush \
-      -r /home/ubuntu/html/domain/public_html/drupal \
-      -l https://domain/drupal \
-       -u root \
-       civicrm-api job.execute
+      sudo drush \
+         -r /home/ubuntu/html/domain/public_html/drupal \
+         -l https://domain/drupal \
+          -u root \
+          civicrm-api job.execute
 
+3. Done
 ***
 Sources:
 
