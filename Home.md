@@ -42,7 +42,7 @@
   * [Drupal-7-Install-Views](https://github.com/skitaila03/devops/wiki/Drupal-7-Install-Views)
   * [Drupal-7-Fix-Permissions](https://github.com/skitaila03/devops/wiki/Drupal-7-Fix-Permissions)
   * [Drupal-7-Drush-Enable-Jobs-in-Cron](https://github.com/skitaila03/devops/wiki/Drupal-7-Drush-Enable-Jobs-in-Cron)
-
+  * [Drupal-Private-file-system-path](https://github.com/skitaila03/devops/wiki/Drupal-Private-file-system-path)
 ***
 Sources:
 
