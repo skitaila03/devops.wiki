@@ -48,7 +48,13 @@
 
 `sudo find . -type f -exec chmod 640 {} \;`
 
-`sudo find sites/default/files/config* -type f -exec chmod 664 {} \;`
+* Fix files permissions
+
+`cd /home/ubuntu/html/domain/public_html/drupal/sites/default`
+
+`sudo find files -type f -exec chmod 664 {} \;`
+
+`chmod 775 files`
 
 ![img6](https://i.imgur.com/oh537hv.png)
 
