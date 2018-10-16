@@ -54,7 +54,7 @@
 
 `sudo find files -type f -exec chmod 664 {} \;`
 
-`chmod 775 files`
+`sudo chown www-data -R files`
 
 ![img6](https://i.imgur.com/oh537hv.png)
 
