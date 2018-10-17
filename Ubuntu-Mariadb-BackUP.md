@@ -96,13 +96,7 @@ Backing up all of the databases at once with mysqldump may result in one large d
 
 6. Create cron daily
 
-* For drupal
-
-`sudo nano /etc/cron.daily/drupal`
-
-* For civicrm
-
-`sudo nano /etc/cron.daily/civicrm`
+`crontab -e`
 
 7. Add the following
 
