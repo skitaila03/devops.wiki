@@ -47,33 +47,74 @@ Backing up all of the databases at once with mysqldump may result in one large d
 
 `chmod 600 /home/ubuntu/.civicrm.cnf`
 
-4. Create a cron job daily
+4. Create sh scripts
+
+* For drupal
+
+`nano /home/ubuntu/drupal.sh`
+
+* Add the following
+
+`mkdir -p /home/ubuntu/backup/sql`
+
+
+    + With Date
+
+`mysqldump --defaults-extra-file=/home/ubuntu/.drupal.cnf -u drupal --single-transaction --quick --lock-tables --databases drupal > /home/ubuntu/backup/sql/drupal-$(date +%F).sql`
+
+    + Without Date
+
+`mysqldump --defaults-extra-file=/home/ubuntu/.drupal.cnf -u drupal --single-transaction --quick --lock-tables --databases drupal > /home/ubuntu/backup/sql/drupal.sql`
+
+* For civicrm
+
+`nano /home/ubuntu/civicrm.sh`
+
+* Add the following
+
+`mkdir -p /home/ubuntu/backup/sql`
+
+
+    + With Date
+
+`mysqldump --defaults-extra-file=/home/ubuntu/.civicrm.cnf -u drupal --single-transaction --quick --lock-tables --databases civicrm > /home/ubuntu/backup/sql/civicrm-$(date +%F).sql`
+
+    + Without Date
+
+`mysqldump --defaults-extra-file=/home/ubuntu/.civicrm.cnf -u civicrm --single-transaction --quick --lock-tables --databases civicrm > /home/ubuntu/backup/sql/civicrm.sql`
+
+5. Give executable permissions
+
+* For drupal
+
+`chmod +x /home/ubuntu/drupal.sh`
+
+* For civicrm
+
+`chmod +x /home/ubuntu/civicrm.sh`
+
+
+6. Create cron daily
 
 * For drupal
 
 `sudo nano /etc/cron.daily/drupal`
 
-* Add the following
-    + With Date
-
-`0 1 * * * /usr/bin/mysqldump --defaults-extra-file=/home/ubuntu/.drupal.cnf -u drupal --single-transaction --quick --lock-tables --databases drupal > drupal-$(date +%F).sql`
-
-    + Without Date
-
-`0 1 * * * /usr/bin/mysqldump --defaults-extra-file=/home/ubuntu/.drupal.cnf -u drupal --single-transaction --quick --lock-tables --databases drupal > drupal.sql`
-
 * For civicrm
 
 `sudo nano /etc/cron.daily/civicrm`
 
-* Add the following
-    + With Date
+7. Add the following
 
-`0 1 * * * /usr/bin/mysqldump --defaults-extra-file=/home/ubuntu/.civicrm.cnf -u civicrm --single-transaction --quick --lock-tables --databases civicrm > civicrm-$(date +%F).sql`
+* For drupal
 
-    + Without Date
+`0 1 * * * /home/ubuntu/drupal.sh` 
 
-`0 1 * * * /usr/bin/mysqldump --defaults-extra-file=/home/ubuntu/.civicrm.cnf -u civicrm --single-transaction --quick --lock-tables --databases civicrm > civicrm.sql`
+* For civicrm
+
+`0 1 * * * /home/ubuntu/civicrm.sh` 
+
+8. Done
 
 * Your databases will be dumped automaticaly everyday at 1 am
 
