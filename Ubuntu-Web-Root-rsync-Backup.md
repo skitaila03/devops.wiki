@@ -174,15 +174,19 @@
 `rsync -r -e ssh /home/ubuntu/html/domain/public_html user@ip:/backup_dir`
 
 5. Save
-6. Open crontab
+6. Give permission
+
+`chmod +x backup.sh`
+
+7. Open crontab
 
 `crontab -e`
 
-7. Add the following line
+8. Add the following line
 
 `0 1 * * * /home/ubuntu/backup.sh`
 
-8. Save
+9. Save
 
 * Your webroot will synced everyday at 1 am.
 
